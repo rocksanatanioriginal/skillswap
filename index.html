@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exchange skills with student mentors using time credits.">
+  <meta name="theme-color" content="#f6f6f1">
+  <title>SkillSwap — Peer Skill Exchange</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#market"><span class="brand-mark" aria-hidden="true">⇄</span> SkillSwap</a>
+      <nav aria-label="Main navigation">
+        <a href="#market">Marketplace</a><a href="#wallet">Wallet</a>
+        <a href="#sessions">My Sessions</a><a href="#mentor">Mentor Desk</a>
+      </nav>
+      <div class="account">
+        <a class="wallet-chip" href="#wallet" id="wallet-chip"></a>
+        <label class="member"><select id="member" aria-label="Switch member"></select></label>
+      </div>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer><span>SkillSwap · Roll number <strong>2601030136</strong></span><button id="reset" class="quiet">Reset demo data</button></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
