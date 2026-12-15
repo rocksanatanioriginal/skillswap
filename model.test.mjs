@@ -108,3 +108,14 @@ test('failed and repeated actions leave the entire record untouched', () => {
   assert.throws(() => book(state, 'offer-2', 'missing', now));
   assert.deepEqual(state, snapshot);
 });
+
+test('mentors cannot teach two overlapping lessons or learn during a lesson', () => {
+  const state = seed(now);
+  reserve(state, 1);
+  state.member = 'kabir';
+  state.offers[5].slots[0].start = now + 2.5 * HOUR;
+  assert.throws(() => reserve(state, 5), /mentor/);
+  state.member = 'leena';
+  assert.throws(() => reserve(state, 6), /mentor/);
+  reserve(state, 2);
+});
