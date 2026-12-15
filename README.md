@@ -10,10 +10,6 @@ The booking engine in `src/model.mts` uses strict TypeScript. Run `npm install` 
 
 This branch also checks both calendars across roles. A student teaching a session cannot take another lesson at the same time, and a mentor cannot be booked for overlapping offers. The live demo uses the main branch.
 
-## Run locally
-
-From this folder, run `python3 -m http.server 8080 --bind 127.0.0.1` and open http://127.0.0.1:8080. The app uses browser JavaScript modules, CSS and localStorage. There are no dependencies to install. Run `node --test model.test.mjs` with Node 20 or newer to check the rules.
-
 ## Submission note
 
 - **Features** — Search 12 skill offers by title or mentor, combine category and level filters, sort by price or rating and book available slots. Switch demo members to inspect wallets, cancel bookings, create offers, complete sessions and rate them. Reset demo data to generate a fresh schedule.
