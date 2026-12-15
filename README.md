@@ -2,6 +2,14 @@
 
 Peer teaching with time credits · PSP
 
+[Open the live exam demo](https://rocksanatanioriginal.github.io/skillswap/)
+
+## Portfolio branch
+
+The booking engine in `src/model.mts` uses strict TypeScript. Run `npm install` and `npm test` to compile it to `model.mjs` and run the tests. The generated module is included so a static host can run it directly. Edit the TypeScript source and rebuild when changing the rules.
+
+This branch also checks both calendars across roles. A student teaching a session cannot take another lesson at the same time, and a mentor cannot be booked for overlapping offers. The live demo uses the main branch.
+
 ## Run locally
 
 From this folder, run `python3 -m http.server 8080 --bind 127.0.0.1` and open http://127.0.0.1:8080. The app uses browser JavaScript modules, CSS and localStorage. There are no dependencies to install. Run `node --test model.test.mjs` with Node 20 or newer to check the rules.
@@ -24,4 +32,4 @@ From this folder, run `python3 -m http.server 8080 --bind 127.0.0.1` and open ht
 
 Each member starts with 10 credits. Wallet balance equals 10 plus signed ledger entries. Booking immediately debits the learner. Only completion credits the mentor. A cancellation records the full cost at least two hours before the start, otherwise half rounded down. The specification leaves the retained late fee unassigned, so it stays out of member wallets. Session intervals can touch at their endpoints. A booked session counts toward the three-booking limit until cancelled or completed.
 
-The model in `model.mjs` checks each action against the current member, session status and time. Seeded ratings represent earlier feedback. New ratings count once per completed session.
+The model in `src/model.mts` checks each action against the current member, session status and time. Seeded ratings represent earlier feedback. New ratings count once per completed session.
