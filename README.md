@@ -2,9 +2,7 @@
 
 Peer teaching with time credits · PSP
 
-## Run locally
-
-From this folder, run `python3 -m http.server 8080 --bind 127.0.0.1` and open http://127.0.0.1:8080. The app uses browser JavaScript modules, CSS and localStorage. There are no dependencies to install. Run `node --test model.test.mjs` with Node 20 or newer to check the rules.
+[Open the live exam demo](https://skillswap-eta-ebon.vercel.app/)
 
 ## Submission note
 
